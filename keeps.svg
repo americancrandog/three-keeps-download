@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 686 124">
+<title>Three Keeps</title>
+<defs>
+ <path id="e" d="M0 21H49L51 41 39 30 20 28V53L34 52 41 45V67L34 60 20 59V88L40 85 54 71 50 95H0L6 88V28Z"/>
+ <path id="word" fill-rule="evenodd" d="M3 4L15 10H29V4H45V10H59V4H75V10H91L101 4 96 40 82 22 62 20V93L74 101 29 115 41 99V20L20 22 5 40Z
+ M100 21H127L121 28V53L143 51V28L137 21H164L158 28V88L164 95H137L143 88V59L121 61V88L127 95H100L106 88V28Z
+ M168 21H204Q226 21 226 40Q226 53 210 58L227 86 239 96Q217 98 211 89L194 61H189V88L195 95H168L174 88V28Z M189 28V54Q210 54 210 41Q210 27 189 28Z
+"/>
+ <path id="second" fill-rule="evenodd" transform="translate(26 0)" d="M366 3L352 16V53L388 16 380 9H421L405 15 368 51 399 93Q410 108 438 117Q394 116 380 99L352 63V88L359 95H325L333 87V23L324 17Z
+ M531 21H564Q591 21 591 43Q591 67 552 67V88L560 95H531L537 88V28Z M552 28V60Q575 60 575 44Q575 27 552 28Z
+ M650 18L648 46Q633 21 617 30Q603 40 628 50Q659 61 651 82Q644 102 609 95L595 99 597 70Q614 97 632 86Q644 76 619 66Q590 55 598 34Q604 17 637 21Z"/>
+ <g id="name"><use xlink:href="#word"/><use xlink:href="#second"/><use xlink:href="#e" transform="translate(230 0) scale(.86 1)"/><use xlink:href="#e" transform="translate(280 0) scale(.86 1)"/><use xlink:href="#e" x="439"/><use xlink:href="#e" x="498"/></g>
+</defs>
+<use xlink:href="#name" y="2" fill="#ffeabc" stroke="#ffeabc" stroke-width="1.5"/>
+<use xlink:href="#name" fill="#241928"/>
+</svg>
