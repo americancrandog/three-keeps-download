@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Three Keeps — Windows Playtest</title>
+<meta name="description" content="A fantasy auto-battler for two rivals. Play the campaign, share a screen or challenge a friend online.">
+<meta property="og:image" content="https://threekeeps.win/first-light.webp">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="field.css">
+</head><body>
+<main>
+<div class="vista">
+<h1>Three Keeps</h1>
+</div>
+<section>
+<button id="watch" aria-haspopup="dialog"><svg viewBox="0 0 58 58" width="49" height="49" aria-hidden="true"><circle cx="29" cy="29" r="26" fill="#111b20" stroke="#edc37b"/><circle cx="29" cy="29" r="22.5" fill="none" stroke="#a8834b"/><path d="M23 18L40 29 23 40Z" fill="#ffe2a2"/></svg>Watch the trailer</button>
+<p>How will you hold the wall?</p>
+<div class="copy">Your rival has spent every last drop of mana on a dragon. You’ve got one round to bring it down. Where will you put the ballistas?</div>
+<div class="rule" aria-hidden="true"><i></i></div>
+<span id="download">Windows playtest coming soon</span>
+<div class="meta">Free playtest &nbsp;·&nbsp; 64-bit &nbsp;·&nbsp; Automatic updates</div>
+<details><summary>Installing &amp; playing online</summary>
+Open <strong>ThreeKeeps-Setup.exe</strong> once. It installs the game for your Windows account and adds a desktop shortcut. This test build is unsigned, so Windows may show a publisher warning. <br><br>
+Start with First Watch or head straight into a battle. When connected, other players can see your chosen name and availability. Select <strong>Invite</strong> beside a friend on the main menu. You can also play the campaign or share one screen offline.</details>
+</section></main>
+<footer>Dopaminergic Industrial Concerns LLC</footer>
+<dialog aria-label="Three Keeps trailer"><button id="close" aria-label="Close trailer">×</button><video controls playsinline preload="none" src="trailer.mp4"></video></dialog>
+<script>
+const modal=document.querySelector('dialog'),film=document.querySelector('video');
+document.querySelector('#watch').onclick=()=>{modal.showModal();film.play().catch(()=>{})};
+document.querySelector('#close').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+modal.onclose=()=>film.pause();
+</script></body></html>
+

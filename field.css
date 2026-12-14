@@ -1,0 +1,22 @@
+@font-face{font-family:Almendra;src:url(almendra.woff2)}
+@font-face{font-family:Alegreya;src:url(alegreya.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#081419;color:#fff1cc;font:18px/1.42 Alegreya,Georgia,serif;text-align:center}
+.vista{height:min(65svh,57vw);min-height:35vw;position:relative;background:linear-gradient(transparent 73%,#081419 100%),url(first-light.webp) center 51%/cover}
+h1{margin:0;font:normal min(8vw,9.8svh)/1 Almendra,serif;color:#291c23;text-shadow:0 1px #fff4c6,0 1px 25px #ffefcb;position:absolute;top:4%;width:100%;letter-spacing:.055em;text-transform:uppercase}
+section{position:relative;margin:-51px auto 0;padding:0 20px;max-width:750px}
+button,a,summary{color:#f4d798;cursor:pointer;transition:filter .2s}
+button{background:none;border:0;display:inline-flex;align-items:center;font:22px Almendra,serif;gap:12px;text-shadow:0 2px 6px black}
+button:hover,a:hover,summary:hover{filter:brightness(1.24)}
+p{margin:13px auto 7px;font:clamp(27px,2.5vw,42px)/1.1 Almendra,serif}
+.copy{color:#c9ceca;max-width:550px;margin:auto;text-wrap:balance}
+.rule{margin:17px auto;width:min(410px,84%);display:flex;align-items:center;gap:10px}
+.rule:before,.rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#be9350)}
+.rule:after{transform:scaleX(-1)}
+i{width:7px;height:7px;transform:rotate(45deg);background:#b98c4d;outline:1px solid #af9155;outline-offset:2px}
+#download{display:inline-flex;align-items:center;justify-content:center;gap:13px;background:linear-gradient(#f2d797,#d4ad64 48%,#c7984c 52%,#e7bc74);padding:15px 32px;border:1px solid #f5d892;box-shadow:inset 0 0 0 3px #694825,inset 0 0 0 4px #ffe9ac,0 5px 18px #0009;color:#241a15;text-decoration:none;font:24px Almendra,serif;text-shadow:0 1px #f4d89b;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px)}
+.meta,details{margin:10px auto;color:#bfcbc8;font-size:16px}
+details{max-width:480px;text-align:left}summary{text-align:center;margin-bottom:13px}footer{margin:24px auto;padding:0 10px;color:#9ba5a1;font-size:14px;letter-spacing:.05em}
+dialog{border:0;background:transparent;padding:0;width:min(95vw,140svh);overflow:visible}dialog::backdrop{background:#040b10f5}
+video{display:block;width:100%;aspect-ratio:16/9;background:black}#close{display:block;margin-left:auto;font:36px Georgia}
+@media(max-aspect-ratio:1/1){.vista{height:74vw;background-position:center}h1{font-size:11vw;top:10%}section{margin-top:-24px}.copy{font-size:17px}#download{font-size:22px;padding:15px 24px}}
+@media(min-aspect-ratio:19/10){.vista{height:44vw;background-position:center 64%}h1{font-size:6vw;top:4%}}
