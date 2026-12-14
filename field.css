@@ -14,10 +14,12 @@ p{margin:13px auto 7px;font:italic 600 clamp(34px,3vw,51px)/1.1 Grenze,serif}
 .rule:before,.rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#be9350)}
 .rule:after{transform:scaleX(-1)}
 i{width:7px;height:7px;transform:rotate(45deg);background:#b98c4d;outline:1px solid #af9155;outline-offset:2px}
-#download{display:inline-flex;align-items:center;justify-content:center;gap:13px;background:linear-gradient(#f2d797,#d4ad64 48%,#c7984c 52%,#e7bc74);padding:15px 32px;border:1px solid #f5d892;box-shadow:inset 0 0 0 3px #694825,inset 0 0 0 4px #ffe9ac,0 5px 18px #0009;color:#241a15;text-decoration:none;font:700 20px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.045em;text-shadow:0 1px #f4d89b;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px)}
+:is(#download,#mac){display:inline-flex;align-items:center;justify-content:center;gap:13px;background:linear-gradient(#f2d797,#d4ad64 48%,#c7984c 52%,#e7bc74);padding:15px 32px;border:1px solid #f5d892;box-shadow:inset 0 0 0 3px #694825,inset 0 0 0 4px #ffe9ac,0 5px 18px #0009;color:#241a15;text-decoration:none;font:700 20px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.045em;text-shadow:0 1px #f4d89b;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px)}
 .meta,details{margin:10px auto;color:#bfcbc8;font-size:16px}
 details{max-width:480px;text-align:left}summary{text-align:center;margin-bottom:13px}footer{margin:24px auto;padding:0 10px;color:#9ba5a1;font-size:14px;letter-spacing:.05em}
 dialog{border:0;background:transparent;padding:0;width:min(95vw,140svh);overflow:visible}dialog::backdrop{background:#040b10f5}
 video{display:block;width:100%;aspect-ratio:16/9;background:black}#close{display:block;margin-left:auto;font:500 36px Barlow,sans-serif}
-@media(max-aspect-ratio:1/1){.vista{height:74vw;background-position:center}h1{top:9%}h1 img{width:80vw}section{margin-top:-24px}#download{font-size:clamp(15px,4.6vw,20px);padding:16px 20px}}
+@media(max-aspect-ratio:1/1){.vista{height:74vw;background-position:center}h1{top:9%}h1 img{width:80vw}section{margin-top:-24px}:is(#download,#mac){font-size:clamp(15px,4.6vw,20px);padding:16px 20px}}
 @media(min-aspect-ratio:19/10){.vista{height:44vw;background-position:center 40%}h1{top:3%}h1 img{width:39vw}}
+
+.downloads{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.downloads a{min-width:260px;justify-content:center}details a{color:#f5d892}
